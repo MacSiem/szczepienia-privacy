@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Privacy Policy — VaxJournal (Moje Szczepienia)</title>
+    <link rel="canonical" href="https://macsiem.github.io/szczepienia-privacy/en/">
     <link rel="alternate" hreflang="ar" href="https://macsiem.github.io/szczepienia-privacy/ar/">
     <link rel="alternate" hreflang="cs" href="https://macsiem.github.io/szczepienia-privacy/cs/">
     <link rel="alternate" hreflang="da" href="https://macsiem.github.io/szczepienia-privacy/da/">
@@ -70,157 +71,93 @@
     </div>
 
 <h1>Privacy Policy — VaxJournal (Moje Szczepienia)</h1>
-<p>Last updated: 2026-09-17 · Effective date: 2026-05-06</p>
+<p>Last updated: 2026-12-16 · Effective date: 2026-05-06</p>
+<p><strong>2.0.18.</strong> Descriptions marked 2.0.18 apply once that version is available for your device. The section on older server backups describes their current status.</p>
 <h2>1. Who we are</h2>
-<p><strong>Moje Szczepienia</strong> is a mobile <strong>vaccination organizer</strong> for families: a calendar, history, and reminders for vaccinations of family members. The app is <strong>informational and organizational only</strong> — it does not diagnose, treat, prevent illness, nor replace medical consultation. All vaccination entries are stored <strong>locally on your device</strong> in encrypted storage; no readable medical data is ever sent to our servers. What does pass through our servers is listed in section 3.2: optional sign-in details, end-to-end encrypted sync data that we cannot decrypt, and technical data needed to deliver notifications.</p>
+<p>VaxJournal (Moje Szczepienia) helps you organize your family’s vaccination records and reminders. It provides information and organizational tools. Consult a healthcare professional for medical advice.</p>
 <p><strong>Data controller:</strong> Maciej Siemiński — the developer of Moje Szczepienia. <strong>Contact:</strong> <a href="mailto:mail@macsiem.dev">mail@macsiem.dev</a></p>
-<p>For the version of the app distributed via Google Play, the data controller is LICENCEPRO POLSKA Sp. z o.o., ul. Huculska 6, 00-730 Warszawa, Polska.</p>
+<p>Maciej Siemiński distributes the App Store version. LICENCEPRO POLSKA Sp. z o.o. is responsible for the organization account and Google Play billing. Maciej Siemiński is the controller of shared family sync on iOS and Android.</p>
 <p>This Privacy Policy explains what personal data Moje Szczepienia processes, how, why, and what rights you have.</p>
-<h2>2. Plain-language summary</h2>
-<p>Moje Szczepienia is a personal vaccination organizer — vaccination records stay on your device in encrypted local storage. We do not run a server that stores readable medical data. We use Unity Ads (only on the Settings screen, never on health-data screens), Sentry for crash reporting, an optional backup in your own iCloud (Apple) and/or Google Drive, optional end-to-end encrypted sync between your devices, and Apple / Google billing for in-app purchases. The app is <strong>not a medical device</strong> and does <strong>not</strong> provide diagnosis, treatment, or medical recommendations. You have full GDPR rights including access, deletion, and portability — most exercisable directly in the app.</p>
-<h2>3. Data we process</h2>
-<h3>3.1 Local-only data</h3>
-<p><strong>Vaccination data</strong> (family member profiles, vaccinations, dates, notes, photos of the vaccination booklet/sticker) are stored <strong>locally on your device</strong>, in encrypted MMKV storage (key generated randomly and kept in Apple Keychain / Android Keystore). We never send this data in readable form to our servers or to any third party. It leaves your device only if you turn on one of the optional features described in section 3.2. So that the Premium trial does not start over, the trial start date is also kept in Apple Keychain / Android Keystore and in your backup; it contains no vaccination data and is not removed by "Erase all data" (see section 8).</p>
-<h3>3.2 Optional account, backup in your own iCloud or Google Drive, sync between your devices, and notifications</h3>
-<p><strong>Account sign-in.</strong> You can sign in with Apple or Google. Our account service (hosted by Cloudflare) then stores an internal user ID, the identifier of your Apple / Google account and your email address if the provider shares it. It stores no vaccination data. Deleting the account in the app removes this information.</p>
-<p><strong>Backup in your own iCloud.</strong> If you connect an Apple account, the app keeps an encrypted backup of your data, including photos of the vaccination booklet (reduced to at most 2048 pixels on the longer side), in its private database in <strong>your</strong> iCloud. Only this app can access that database, and the app cannot see any of your other iCloud data. On iPhone the app uses the iCloud account signed in on the phone. On Android you sign in on Apple's page in the system browser, so the app never sees your Apple password; Apple then gives the app an iCloud session token, which is kept encrypted on your device (Android Keystore), and Apple asks you to sign in again at least every 2 weeks. The return from that sign-in to the app passes through our page auth.szczepienia.macsiem.dev (hosted by Cloudflare), which does not store the token. The encryption key is kept in the same private database, so on a new phone — iPhone or Android — you restore your data just by signing in with Apple. This also means that Apple, as the storage provider, may be technically able to access the backup, depending on the data protection settings of your Apple account. To delete this backup, on an Apple device open Settings → your Apple Account → iCloud → Manage Storage, choose this app and delete its data.</p>
-<p><strong>Backup in your own Google Drive.</strong> If you connect a Google account, the app keeps an encrypted backup of your data, including photos of the vaccination booklet (reduced to at most 2048 pixels on the longer side), in its private app folder on <strong>your</strong> Google Drive. The folder is hidden, only this app can access it, and the app cannot see any of your other Drive files. The encryption key is kept in the same private folder, so on a new phone you restore your data just by signing in with Google — no recovery words needed. This also means that Google, as the storage provider, is technically able to access the backup, as with any other data in your Google account. If you connect both Apple and Google, the backup is kept in both places. <strong>No copy of your data, from either backup, is stored on our servers.</strong> You can turn the backup off in Settings, which stops further uploads. To delete the backup itself, remove the app's hidden data in Google Drive (Settings → Manage apps).</p>
-<p><strong>Sync between your devices.</strong> If you pair devices, entries travel between them end-to-end encrypted through our relay (hosted by Cloudflare). The relay stores only encrypted data that it cannot decrypt, together with the push notification tokens of the paired devices, until you unpair or for up to 365 days after the last activity. Notifications about new entries are delivered through the Expo push service and contain no vaccination data.</p>
-<p><strong>Announcements and notifications.</strong> To show in-app announcements and send notifications, the app registers with our notification service (hosted by Cloudflare) a random installation identifier, a push notification token, the platform, language, app version, release channel and whether Premium is active. This contains no vaccination data and is kept until you ask us to delete it.</p>
-<p><strong>Encrypted file.</strong> You can also export an encrypted backup file and keep it wherever you choose, for example iCloud Drive, Google Drive or Files.</p>
-<h3>3.3 Diagnostic data (Sentry)</h3>
-<p>Moje Szczepienia integrates Sentry (sentry.io) for crash and error reporting. Sentry collects:</p>
+<h2>2. Vaccination records and local data</h2>
+<p>The app stores profiles, vaccination dates, notes, reminders and photos you add in encrypted storage on your device. It uses Apple Keychain or Android Keystore to protect the local encryption key. You can use the organizer without signing in. The app does not connect to HealthKit or Health Connect. If you choose to export or share records or photos, the destination you select receives the exported files.</p>
+<p>The app can use the camera or your photo library to add images, the system file picker to import or export files, and system notifications to show reminders. If you enable the app lock, the operating system handles biometric authentication.</p>
+
+<h2>3. Accounts, backups and sync</h2>
+<h3>Signing in and linking accounts</h3>
+<p>Our account service on Cloudflare handles optional sign-in with Apple or Google. It processes an internal account ID, provider identifiers, your email address when the provider supplies it, sign-in links and information used to manage Premium access. You can link Apple and Google sign-ins to the same VaxJournal account. You choose separately whether to turn on a backup.</p>
+<p>Google Sign-In lets you sign in to VaxJournal and connect Google Drive. We use the account identifier and, if Google supplies it, the email address to identify your account and link sign-in methods. With the Google Drive application data permission, VaxJournal reads, creates and updates only its private folder to save or restore your encrypted app data. VaxJournal does not access your other Drive files. We do not sell Google user data or use it for ads. Cloudflare hosts the VaxJournal account service. Google hosts the private Drive folder in your Google account.</p>
+<h3>Optional copies in your iCloud or Google Drive</h3>
+<p>In version 2.0.18, after your separate explicit consent to backup, the app writes new backups to the iCloud or Google Drive accounts you connect for backup. If both are connected, each can hold a separate copy. Backups can include profiles, vaccination records, notes, photos and the trial start date. The app encrypts the backup and stores its recovery key in app-specific storage in the same cloud account. Our server does not receive that key. The cloud provider has technical access to the backup and key. The provider handles this storage under its own privacy and security terms.</p>
+<p>On iPhone, iCloud backup uses the Apple Account configured on the phone. On Android, iCloud backup availability depends on the app configuration. When available, Apple handles iCloud sign-in in your browser and supplies a session token. The return to the app goes through our Cloudflare-hosted sign-in return page, which is designed to forward the token without storing it. The app protects the token on the device and sends it to Apple for iCloud requests.</p>
+<p>Switching off backup stops future writes by the app. Remove the existing copy separately in iCloud storage settings or by deleting hidden app data in Google Drive. The <a href="https://macsiem.github.io/szczepienia-privacy/delete-data.html#en">deletion instructions</a> also cover exported copies.</p>
+<h3>Server backups from older app versions</h3>
+<p>Older versions could store an encrypted backup in our Cloudflare account service. Historical ciphertext remains in D1 storage. The operator does not read the contents of the historical backup or transfer it to another cloud. Older apps can retrieve the ciphertext after sign-in and, with the required authorization, replace it. Availability of that path depends on the active service and app version. Current versions save new backups to iCloud or Google Drive. A new copy in your cloud does not automatically delete the historical server copy.</p>
+<p>For a request concerning a historical backup, its storage or deletion, use the <a href="https://macsiem.github.io/szczepienia-privacy/delete-data.html#en">deletion request page</a>. We will consider the request in light of the actual data involved and applicable law. Switching off backup does not delete copies already stored.</p>
+<h3>Synchronization between paired devices</h3>
+<p>Family sync encrypts record and profile content between paired devices (end-to-end). The Cloudflare server relays encrypted data. The server also processes metadata, including account and pairing identifiers, public keys, transmission times and data identifiers, and push tokens if you enable notifications. In version 2.0.18 the app sends a neutral display name and opaque sync data identifiers. Public keys are supplied by the server and remembered on first contact. They are not independently verified during pairing.</p>
+
+<p>Family sync is optional and initiated by the user. You may sync your own profile and profiles of people in your care within the scope of your authority. In the family sync feature of version 2.0.18, a profile of another adult without a documented basis is not transferred, including from the offline queue. The phone owner’s statement does not replace that adult’s consent. Another adult can give their own consent on their phone by joining the family with one tap after reviewing the sync information. We do not assume who created older profiles.</p>
+<p><strong>2.0.18.</strong> When you choose to leave a family, the app pauses family syncing on that device and keeps the data stored there. If you are offline, the request stays on your device. Once you are back online, you can return to family settings and finish sending it yourself. You can also choose to disconnect on this device only. A local disconnection does not notify other devices. Withdrawing consent in the app also stops syncing on the device where you withdraw consent.</p>
+<p>Once accepted by the sync service, the signed departure notice is available for other devices to download. Other devices can continue syncing through existing connections until they receive and apply the notice. A device that applies the change removes the departing member from the family and uses a new encryption key. Data previously stored on other devices remains on those devices.</p>
+<p>The service may continue to hold encrypted packets, including packets containing health data, and technical connection information such as the pairing code, device identifiers, public keys, pairing timestamps and status, and push registration if used. The version tested keeps up to the 200 newest packets per connection. An inactive connection expires 365 days after the last activity that renewed it. Leaving a family, disconnecting locally or withdrawing consent in the app does not automatically erase records held by the service. Older apps without signed departure support may require local disconnection.</p>
+
+<h2>4. App updates, push notifications and version reporting</h2>
+<p>Vaccination reminders scheduled by the app can appear locally on your device. Sync alerts and app-update notifications use Expo Push Service for delivery through Apple Push Notification service (APNs) on iOS or Firebase Cloud Messaging (FCM) on Android. The delivery services handle routing tokens and the notification payload. These remote notifications are designed to contain technical or app-update information without vaccination records or photos.</p>
+<p>To display in-app announcements, the app requests eligible messages from our Cloudflare service. The request includes platform, app version, language, release track, Premium status and identifiers of dismissed announcements. It can also include an existing installation identifier.</p>
+<p>Where the update notification service is available, you can turn it on in the app and allow system notifications. To register and deliver updates, our Cloudflare service processes a random installation ID, the Expo push token, platform, language, app version and build, update preference, distribution channel and Premium status. Turn update notifications off in the app to unregister. If the device is offline, the app can retry the removal when it reconnects. You can also block notifications in your device settings.</p>
+<p>Version 2.0.18 can report the app version and build, platform and release track to our Cloudflare service with a random installation ID. We use counts by version to plan support for older releases. This report is separate from notification registration and can be sent with notifications turned off. It uses no push token or vaccination records. When the version reporting service accepts a report, the per-installation record expires after 120 days without another report.</p>
+
+<h2>5. Diagnostics and advertising</h2>
+<h3>Sentry crash and error reports</h3>
+<p>We use Sentry to investigate crashes and app errors. Reports can include stack traces, technical error and event codes, device and operating system information, and app version, build and release channel. The app filters reports to limit the details sent and is designed to exclude account and vaccination records, photos and credentials. Diagnostic data is stored under the retention settings for our Sentry service. Contact us for details about a retention or deletion request.</p>
+<h3>Unity Ads</h3>
+<p>When ads are available, the free version can show a Unity Ads banner on the Settings screen. Premium access, including the in-app trial, disables the banner. Depending on your choices and device settings, Unity Ads may process advertising or device identifiers, approximate location, diagnostics, ad views and taps, and eligible purchase-related signals. Unity uses this information for ad delivery, measurement and fraud prevention. Its privacy policy explains how it uses, shares and retains the data.</p>
+<p>Change your advertising choice with the “Personalized ads” switch in Settings. Limited ads may still be shown. On iOS, personalized advertising through the app requires both the in-app choice and Apple’s App Tracking Transparency permission. Change that system permission under Settings → Privacy &amp; Security → Tracking. On Android, manage your advertising ID in the device’s privacy or ads settings.</p>
+
+<h2>6. Purchases and the Premium trial</h2>
+<p>The app’s 14-day Premium trial starts without a purchase and ends without a charge. To avoid restarting the trial, the app keeps its start date in protected device storage and can include it in backups. Erasing local records in the app can leave the trial date in place.</p>
+<p>Apple or Google processes purchases and payments and retains transaction records under its own policies. The app uses purchase and entitlement information to unlock Premium and restore eligible purchases. When you use a VaxJournal account, the account service can keep Premium entitlement information for that account. The store shows the products, prices and billing periods available to you. Subscriptions renew until canceled through the store. Deleting your VaxJournal account leaves the store subscription active. See the <a href="https://macsiem.github.io/szczepienia-privacy/terms/#en">terms of use and purchases</a> for subscription management, restoration and one-time purchases.</p>
+
+<h2>7. Purposes and legal bases</h2>
 <ul>
-<li>error stack traces (crash logs),</li>
-<li>device info (model, OS version, locale),</li>
-<li>app version and build number.</li>
+<li><strong>Providing the features you request (GDPR Art. 6(1)(b)).</strong> This includes operating the organizer, optional sign-in, notifications and purchase fulfillment. Sync and backup also require the consent described below.</li>
+<li><strong>Legitimate interests (Art. 6(1)(f)).</strong> We use technical diagnostics and version reporting to maintain the app and support upgrades. We also use technical data to prevent abuse. You can object to processing on this basis.</li>
+<li><strong>Explicit consent for health data (GDPR Art. 6(1)(a) and Art. 9(2)(a)).</strong> In version 2.0.18, before inviting someone to a family or joining one, we separately ask for your explicit consent to sync health data. Before enabling backup, we ask for separate explicit consent to backup. The app records the date and version of each consent. You can withdraw either consent in settings. Withdrawal does not affect the lawfulness of earlier processing. Consent given now is not treated as consent to past processing. Disabling a feature does not automatically delete existing data. Deletion is described above.</li>
+<li><strong>Consent for advertising or tracking (Art. 6(1)(a)).</strong> Where required, we use your choices in the app and applicable system permissions. You can withdraw consent without affecting prior lawful processing.</li>
+<li><strong>Legal obligations (Art. 6(1)(c)).</strong> We process data as required to comply with obligations such as responding to verified rights requests.</li>
 </ul>
-<p>The app is designed to exclude vaccination records, usernames and other sensitive information from diagnostic reports, and filters known sensitive fields. Error reports may still contain information included in an error or its context. Diagnostic data is retained by Sentry for up to <strong>90 days</strong>.</p>
-<h3>3.4 Advertising (Unity Ads)</h3>
-<p>Moje Szczepienia shows non-invasive ads on Settings only (no ads on vaccination data screens). Ads are delivered by <strong>Unity Ads</strong>, whose SDK collects:</p>
+
+<h2>8. Recipients, transfers and retention</h2>
 <ul>
-<li>the <strong>Advertising ID</strong> (Android Advertising ID / Apple IDFA), shared with Unity Ads to serve ads;</li>
-<li>diagnostic data and approximate location;</li>
-<li>purchase history and interactions with ads, such as views and taps, for advertising and analytics; ad interactions also support fraud prevention. Unity may collect and share these data; its documented ad interaction collection is limited to the ad experience itself.</li>
+<li><a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a> hosts the account and legacy backup service, device sync, the Apple sign-in return page, update registrations and version reporting.</li>
+<li><a href="https://www.apple.com/legal/privacy/">Apple</a> provides Apple sign-in, iCloud, iOS purchase processing and APNs. <a href="https://policies.google.com/privacy">Google</a> provides Google sign-in, Drive, Android purchase processing and FCM.</li>
+<li><a href="https://expo.dev/privacy">Expo</a> routes remote notifications to APNs and FCM.</li>
+<li><a href="https://sentry.io/privacy/">Sentry</a> receives technical diagnostic reports. <a href="https://unity.com/legal/privacy-policy">Unity</a> provides ads and related measurement.</li>
 </ul>
-<p>Default mode is <strong>non-personalized ads</strong>. On iOS, the App Tracking Transparency (ATT) prompt asks for your consent before any tracking-grade identifier is used; on Android you control the Advertising ID under system Settings. Ads can be permanently disabled via the Lifetime / Premium IAP.</p>
-<h3>3.5 In-app purchases (IAP)</h3>
-<p>Moje Szczepienia offers paid features through Apple In-App Purchase (iOS) and Google Play Billing (Android). When you make a purchase:</p>
-<ul>
-<li>Apple / Google process all card and account data — <strong>we never see your card number, billing address, or full account information</strong>;</li>
-<li>Apple / Google return a purchase token / transaction receipt that Moje Szczepienia stores locally to validate entitlement;</li>
-<li>restore purchases re-fetches your existing entitlements from Apple / Google.</li>
-</ul>
-<p>Available products: lifetime premium unlock, optional tip jar, optional annual subscription.</p>
-<h3>3.6 Device permissions</h3>
-<ul>
-<li><strong>Photos / Media</strong> (<code>READ_MEDIA_IMAGES</code> / <code>PHPhotoLibrary</code>): add or process images from the gallery (optional unless required for app's core function).</li>
-<li><strong>Files</strong> (<code>READ_EXTERNAL_STORAGE</code> / iOS Files): pick documents/archives (only when you choose a file).</li>
-<li><strong>Notifications</strong> (<code>POST_NOTIFICATIONS</code> / <code>UNUserNotificationCenter</code>): reminders and operation status (optional).</li>
-<li><strong>Vibrate</strong> (<code>VIBRATE</code>): haptic UI feedback (optional).</li>
-</ul>
-<p>Each permission is requested contextually. You can deny any permission and still use the core features (where applicable).</p>
-<h3>3.7 What we do NOT collect</h3>
-<ul>
-<li>Your name, phone number or address. An account is not required; your email address is processed only if you choose to sign in (section 3.2).</li>
-<li>Contacts list, calendar, SMS, call logs.</li>
-<li>Precise location.</li>
-<li>Browsing history outside the app.</li>
-<li>Biometric data (Face ID / Touch ID is used only as a system-level lock and never leaves your device).</li>
-<li>Health (HealthKit / Health Connect), financial, or payment card data — <code>Moje Szczepienia</code> does <strong>not</strong> integrate HealthKit or Health Connect; vaccination entries are user-typed organizational data, not data exchanged with system health stores.</li>
-</ul>
-<h2>4. Why we process this data (purposes)</h2>
-<ul>
-<li><strong>Run the app on your device</strong> — local storage and (where present) encryption let your data persist between sessions.</li>
-<li><strong>Back up and sync your own data</strong> — a backup in your own iCloud or Google Drive and end-to-end encrypted sync between your own devices; we cannot read this data.</li>
-<li><strong>Improve stability</strong> — Sentry diagnostics help fix crashes that affect your usage.</li>
-<li><strong>Sustain the free tier</strong> — Unity Ads delivers non-invasive ads to fund users who do not buy premium.</li>
-<li><strong>Process purchases</strong> — Apple / Google billing fulfils premium entitlements you choose to buy.</li>
-</ul>
-<h2>5. Legal basis (GDPR Article 6)</h2>
-<p>For users in the European Economic Area, United Kingdom, and Switzerland:</p>
-<ul>
-<li><strong>Performance of a contract</strong> (Art. 6(1)(b)) — running the app, your optional account, backup and device-to-device sync, notifications, processing your purchases.</li>
-<li><strong>Legitimate interest</strong> (Art. 6(1)(f)) — Sentry diagnostics, fraud / abuse prevention, non-personalized advertising. Our interest is improving stability and sustaining the free tier; this does not override your fundamental rights.</li>
-<li><strong>Consent</strong> (Art. 6(1)(a)) — personalized advertising, where you grant consent via the ATT prompt (iOS) or in-app preference. You may withdraw consent at any time without affecting prior processing.</li>
-<li><strong>Legal obligation</strong> (Art. 6(1)(c)) — only when we must respond to a lawful request from authorities.</li>
-</ul>
-<h2>6. Recipients (with whom we share data)</h2>
-<p>We do <strong>not sell</strong> personal data. The categories of recipients are limited to providers strictly required to run the app:</p>
-<table>
-<thead><tr><th>Recipient</th><th>Purpose</th><th>Data category</th><th>Privacy policy</th></tr></thead>
-<tbody>
-<tr><td>Unity Technologies (Unity Ads)</td><td>Serve ads</td><td>Advertising and other identifiers, approximate location, diagnostics, purchase history and ad interactions</td><td><a href="https://unity.com/legal/privacy-policy">https://unity.com/legal/privacy-policy</a></td></tr>
-<tr><td>Functional Software Inc. (Sentry)</td><td>Crash reporting</td><td>Stack traces, device metadata</td><td><a href="https://sentry.io/privacy/">https://sentry.io/privacy/</a></td></tr>
-<tr><td>Apple Inc. (App Store / IAP)</td><td>In-app purchase processing on iOS</td><td>Purchase token, account-level entitlement</td><td><a href="https://www.apple.com/legal/privacy/">https://www.apple.com/legal/privacy/</a></td></tr>
-<tr><td>Google LLC (Play Billing)</td><td>In-app purchase processing on Android</td><td>Purchase token, account-level entitlement</td><td><a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></td></tr>
-<tr><td>Apple Inc. (iCloud)</td><td>Optional backup in your own iCloud (iOS and Android)</td><td>Encrypted app data and its encryption key in the app's private database; on Android also the iCloud session token sent with each request</td><td><a href="https://www.apple.com/legal/privacy/">https://www.apple.com/legal/privacy/</a></td></tr>
-<tr><td>Google LLC (Google Drive)</td><td>Optional backup in your own Google Drive (iOS and Android)</td><td>Encrypted app data and its encryption key in the app's private folder</td><td><a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></td></tr>
-<tr><td>Cloudflare, Inc.</td><td>Hosting of account sign-in, the page that returns you to the app after Apple sign-in on Android, the device-to-device sync relay and the notification service</td><td>Account identifiers and email; the iCloud session token passing through the return page (not stored); end-to-end encrypted sync data; installation identifier, push tokens and app details</td><td><a href="https://www.cloudflare.com/privacypolicy/">https://www.cloudflare.com/privacypolicy/</a></td></tr>
-<tr><td>650 Industries, Inc. (Expo push service)</td><td>Delivery of notifications</td><td>Push token, notification text without vaccination data</td><td><a href="https://expo.dev/privacy">https://expo.dev/privacy</a></td></tr>
-</tbody></table>
-<p>We may disclose data if required by a valid court order or other binding legal process, after verifying the request and notifying you where lawful.</p>
-<h2>7. International transfers</h2>
-<p>Some of the recipients above are located outside the European Economic Area (mainly in the United States). Where transfers occur, they are protected by:</p>
-<ul>
-<li>the <strong>European Commission's adequacy decision</strong> (EU-US Data Privacy Framework) for providers certified under the Framework, including Google LLC;</li>
-<li><strong>Standard Contractual Clauses (SCCs)</strong> as adopted by the European Commission, supplemented by additional safeguards where applicable;</li>
-<li>the recipients' own published transfer mechanisms (e.g. Apple's binding corporate privacy commitments).</li>
-</ul>
-<p>You can request a copy of the relevant safeguards by writing to <a href="mailto:mail@macsiem.dev">mail@macsiem.dev</a>.</p>
-<h2>8. Retention</h2>
-<table>
-<thead><tr><th>Data</th><th>Where it lives</th><th>How long</th></tr></thead>
-<tbody>
-<tr><td>Your in-app data</td><td>Your device only (encrypted)</td><td>Until you delete it, uninstall the app, or wipe app data</td></tr>
-<tr><td>Backup in your iCloud</td><td>The app's private database in your Apple account</td><td>Until you delete the app's data in iCloud storage settings on an Apple device</td></tr>
-<tr><td>Backup in your Google Drive</td><td>The app's private folder in your Google account</td><td>Until you delete the app's hidden data in Google Drive</td></tr>
-<tr><td>Account sign-in details</td><td>Our account service (Cloudflare)</td><td>Until you delete the account in the app</td></tr>
-<tr><td>Encrypted device-to-device sync data</td><td>Our relay (Cloudflare)</td><td>Until you unpair, or up to 365 days after the last activity</td></tr>
-<tr><td>Notification registration</td><td>Our notification service (Cloudflare)</td><td>Until you ask us to delete it</td></tr>
-<tr><td>Premium trial start date</td><td>Apple Keychain / Android Keystore on your device, and your backup</td><td>Kept after "Erase all data" so the trial does not start over; removed when the app is uninstalled on Android (on iPhone the Keychain may keep it) or when the backup is deleted</td></tr>
-<tr><td>Advertising ID</td><td>Unity Ads systems</td><td>Per Unity's retention policy</td></tr>
-<tr><td>Sentry crash data</td><td>Sentry systems</td><td>Up to 90 days from the event</td></tr>
-<tr><td>IAP purchase token / receipt</td><td>Your device + Apple / Google</td><td>Until you uninstall; Apple / Google keep transaction records per their own policies</td></tr>
-</tbody></table>
+<p>These providers may process information outside the European Economic Area. Where data protection law requires safeguards for a transfer, applicable safeguards can include an adequacy decision or standard contractual clauses. Contact us for information about the safeguards for a particular transfer.</p>
+<p>Local data stays on your device until you erase it or the app’s storage is removed. Data saved to your cloud account follows the storage and deletion settings for that account. To delete your VaxJournal account or request removal of associated personal data, follow the <a href="https://macsiem.github.io/szczepienia-privacy/delete-data.html#en">deletion instructions</a>. See the relevant features above for retention and deletion of legacy backups, sync and notification data, trial information, diagnostics, advertising and purchases.</p>
+
 <h2>9. Your rights (GDPR Art. 15–22)</h2>
 <p>You have the following rights regarding your personal data:</p>
 <ul>
-<li><strong>Right of access (Art. 15)</strong> — confirmation whether we process your data and a copy of it. Most of your data is already on your device; export from the app or write to us for the rest.</li>
+<li><strong>Right of access (Art. 15)</strong> — confirmation whether we process your data and a copy of it. Most of your data is already on your device. Export from the app or write to us for the rest.</li>
 <li><strong>Right to rectification (Art. 16)</strong> — correct inaccurate data. Edit data directly in the app.</li>
-<li><strong>Right to erasure / "right to be forgotten" (Art. 17)</strong> — delete all data via Settings → "Erase all data", or by uninstalling the app (the Premium trial start date is kept, see section 8); delete your account in the app; remove the backup from iCloud (on an Apple device: Settings → your Apple Account → iCloud → Manage Storage) and from Google Drive (Settings → Manage apps); for the notification registration, write to us.</li>
-<li><strong>Right to restrict processing (Art. 18)</strong> — request a temporary halt; write to us.</li>
+<li><strong>Right to erasure (Art. 17)</strong> — request deletion of personal data. See the <a href="https://macsiem.github.io/szczepienia-privacy/delete-data.html#en">data deletion instructions</a> for account deletion, local data, backups and notification settings.</li>
+<li><strong>Right to restrict processing (Art. 18)</strong> — request a temporary halt. Write to us.</li>
 <li><strong>Right to data portability (Art. 20)</strong> — Settings → "Export data" produces a JSON / Markdown bundle.</li>
-<li><strong>Right to object (Art. 21)</strong> — object to processing based on legitimate interest, especially profiling-style ads. Disable personalized ads in app settings or via system controls.</li>
+<li><strong>Right to object (Art. 21)</strong> — object to processing based on legitimate interest. You can also change your advertising choices as described in section 5.</li>
 <li><strong>Right not to be subject to automated decisions (Art. 22)</strong> — Moje Szczepienia does not make automated decisions with legal or similarly significant effect about you.</li>
 </ul>
-<p>To exercise any right, write to <a href="mailto:mail@macsiem.dev">mail@macsiem.dev</a>. We respond within 30 days (extendable by 60 days for complex requests, with notice).</p>
+<p>To exercise your rights, write to <a href="mailto:mail@macsiem.dev">mail@macsiem.dev</a>. We may ask for information needed to verify your request. Please leave medical records, passwords and authentication codes out of your message.</p>
 <h2>10. Right to lodge a complaint (GDPR Art. 77)</h2>
 <p>If you believe we are processing your data unlawfully, you may file a complaint with a supervisory authority. For Polish residents:</p>
 <p><strong>Prezes Urzędu Ochrony Danych Osobowych (PUODO)</strong> ul. Stawki 2, 00-193 Warszawa, Poland <a href="https://uodo.gov.pl">https://uodo.gov.pl</a></p>
 <p>You may also file a complaint with the supervisory authority of your habitual residence, place of work, or place of the alleged infringement in another EEA country.</p>
 <h2>11. Children's privacy</h2>
-<p>Moje Szczepienia is <strong>not directed at children under 13</strong> (under 16 where applicable per local law). We do not knowingly collect personal data from children under that age. Where parents enter children's vaccination data into the app, the app acts as a <strong>personal organizer for the parent</strong>; the entries remain on the parent's device under the parent's control. If you believe a child has provided us personal data without parental consent, contact us at <a href="mailto:mail@macsiem.dev">mail@macsiem.dev</a> and we will delete it promptly.</p>
-<p>The "Designed for Families" / "Ages 5+" Apple / Google flags are <strong>not</strong> set on Moje Szczepienia — the app is rated for general audiences 13+.</p>
-<h2>12. Security</h2>
-<ul>
-<li><strong>Encrypted-at-rest local storage</strong> — vaccination entries, profiles, and reminders are stored in MMKV with a device-derived encryption key kept in Apple Keychain (iOS) / Android Keystore (Android). The key never leaves your device.</li>
-<li><strong>We cannot read your vaccination data</strong> — entries leave your device only if you turn on the backup or device-to-device sync. The backup goes to your own iCloud or Google Drive, never to our servers; sync passes through our relay only as end-to-end encrypted data that we cannot decrypt.</li>
-<li><strong>No HealthKit / Health Connect integration</strong> — we do not read from or write to system health stores; vaccination entries are user-typed organizational data only.</li>
-<li><strong>Transport security</strong> — all network calls (remote vaccine reference data refresh, ads, IAP) use HTTPS / TLS 1.2+.</li>
-<li><strong>Minimization</strong> — we collect only what is required for the listed organizational purposes.</li>
-</ul>
-<p>No system is 100% secure; please keep your device updated and use strong device locks.</p>
-<h2>13. App Tracking Transparency (iOS) and Advertising ID</h2>
-<p>On iOS, before any tracking-grade identifier is used by Unity Ads, Moje Szczepienia shows the system <strong>App Tracking Transparency</strong> prompt. If you decline, Moje Szczepienia serves only non-personalized ads.</p>
-<p>On Android, you can reset or limit your Advertising ID under <strong>Settings → Google → Ads</strong>. Choosing "Delete advertising ID" stops Unity Ads from using a personal identifier; non-personalized ads continue to be shown.</p>
-<h2>14. In-app purchases</h2>
-<p><a href="../terms/#en">Terms of use and purchases</a></p>
-<p>Moje Szczepienia offers the following in-app products through Apple App Store and Google Play: lifetime premium unlock, optional tip jar, optional annual subscription.</p>
-<p>All payment data is handled by <strong>Apple Inc.</strong> (App Store / iTunes account) or <strong>Google LLC</strong> (Play Billing). We never see your card number, your billing address, or your full Apple ID / Google account. Apple and Google return only an opaque purchase token and entitlement metadata that we use to unlock features. Subscriptions can be cancelled at any time in iOS Settings → Apple ID → Subscriptions or in the Google Play app → Subscriptions; cancellation rules are governed by Apple / Google.</p>
-<h2>15. Changes to this policy</h2>
-<p>We may update this policy as the app, third-party SDKs, or applicable law change. Material changes will be announced in-app and the "Last updated" date at the top will change. Continuing to use Moje Szczepienia after a change constitutes acceptance of the updated policy.</p>
-<h2>16. Contact</h2>
+<p>The app is intended for adults organizing their own or their family’s records. If you add records about a child, you control which optional backup, export or syncing features you use for those records. If you believe a child has sent us personal information, contact <a href="mailto:mail@macsiem.dev">mail@macsiem.dev</a>.</p>
+<h2>12. Changes to this policy</h2>
+<p>We update the date at the top of this page when we revise the policy.</p>
+<h2>13. Contact</h2>
 <p>For privacy questions, exercise of rights, or concerns about this policy:</p>
 <p><strong>Maciej Siemiński</strong> Email: <a href="mailto:mail@macsiem.dev">mail@macsiem.dev</a></p>
 <p>Canonical version of this policy: <a href="https://macsiem.github.io/szczepienia-privacy/">https://macsiem.github.io/szczepienia-privacy/</a> Source: <a href="https://github.com/MacSiem/szczepienia-privacy">https://github.com/MacSiem/szczepienia-privacy</a></p>

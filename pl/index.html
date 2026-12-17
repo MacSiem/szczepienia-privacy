@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Privacy Policy — VaxJournal (Moje Szczepienia)</title>
+    <link rel="canonical" href="https://macsiem.github.io/szczepienia-privacy/pl/">
     <link rel="alternate" hreflang="ar" href="https://macsiem.github.io/szczepienia-privacy/ar/">
     <link rel="alternate" hreflang="cs" href="https://macsiem.github.io/szczepienia-privacy/cs/">
     <link rel="alternate" hreflang="da" href="https://macsiem.github.io/szczepienia-privacy/da/">
@@ -70,157 +71,93 @@
     </div>
 
 <h1>Polityka prywatności — VaxJournal (Moje Szczepienia)</h1>
-<p>Ostatnia aktualizacja: 2026-09-17 · Data wejścia w życie: 2026-05-06</p>
+<p>Ostatnia aktualizacja: 2026-12-16 · Data wejścia w życie: 2026-05-06</p>
+<p><strong>2.0.18.</strong> Opisy oznaczone 2.0.18 obowiązują, gdy ta wersja będzie dostępna na Twoim urządzeniu. Część o starszych kopiach serwerowych opisuje ich aktualny stan.</p>
 <h2>1. Kim jesteśmy</h2>
-<p><strong>Moje Szczepienia</strong> to mobilny <strong>organizer szczepień</strong> dla rodziny: kalendarz, historia i przypomnienia o szczepieniach członków rodziny. Aplikacja ma charakter <strong>informacyjny i organizacyjny</strong> — nie diagnozuje, nie leczy, nie zapobiega chorobom ani nie zastępuje konsultacji medycznej. Wszystkie wpisy szczepień są przechowywane <strong>lokalnie na Twoim urządzeniu</strong> w zaszyfrowanym storage; żadne czytelne dane medyczne nigdy nie są wysyłane na nasze serwery. To, co faktycznie przechodzi przez nasze serwery, opisuje punkt 3.2: opcjonalne dane logowania, zaszyfrowane od końca do końca dane synchronizacji, których nie jesteśmy w stanie odszyfrować, oraz dane techniczne potrzebne do dostarczania powiadomień.</p>
+<p>VaxJournal (Moje Szczepienia) pomaga porządkować wpisy o szczepieniach rodziny i ustawiać przypomnienia. Aplikacja ma charakter informacyjny i organizacyjny. W sprawach medycznych skonsultuj się z pracownikiem ochrony zdrowia.</p>
 <p><strong>Administrator danych:</strong> Maciej Siemiński — twórca aplikacji Moje Szczepienia. <strong>Kontakt:</strong> <a href="mailto:mail@macsiem.dev">mail@macsiem.dev</a></p>
-<p>W przypadku wersji aplikacji dystrybuowanej przez Google Play administratorem danych jest LICENCEPRO POLSKA Sp. z o.o., ul. Huculska 6, 00-730 Warszawa, Polska.</p>
+<p>Wersję App Store dystrybuuje Maciej Siemiński. LICENCEPRO POLSKA Sp. z o.o. odpowiada za konto organizacji i rozliczenia Google Play. Administratorem wspólnej synchronizacji rodzinnej na iOS i Androidzie jest Maciej Siemiński.</p>
 <p>Niniejsza polityka opisuje, jakie dane osobowe Moje Szczepienia przetwarza, w jaki sposób, w jakim celu i jakie prawa przysługują Tobie.</p>
-<h2>2. Streszczenie w prostym języku</h2>
-<p>Moje Szczepienia to osobisty organizer szczepień — wpisy szczepień pozostają na Twoim urządzeniu w zaszyfrowanej pamięci lokalnej. Nie utrzymujemy serwera, który przechowywałby czytelne dane medyczne. Korzystamy z Unity Ads (wyłącznie na ekranie Ustawień, nigdy na ekranach z danymi szczepień), Sentry (raportowanie awarii), opcjonalnej kopii na Twoim własnym iCloud (Apple) i/lub Dysku Google, opcjonalnej synchronizacji między Twoimi urządzeniami szyfrowanej od końca do końca oraz Apple / Google billing (zakupy w aplikacji). Aplikacja <strong>nie jest urządzeniem medycznym</strong> i <strong>nie</strong> świadczy diagnozy, leczenia ani rekomendacji medycznych. Masz pełne prawa wynikające z RODO: dostęp, sprostowanie, usunięcie, przenośność — większość możesz wykonać samodzielnie w aplikacji.</p>
-<h2>3. Jakie dane przetwarzamy</h2>
-<h3>3.1 Dane wyłącznie lokalne</h3>
-<p><strong>Dane szczepień</strong> (profile członków rodziny, szczepienia, daty, notatki, zdjęcia książeczki/naklejki) są przechowywane <strong>lokalnie na Twoim urządzeniu</strong>, w zaszyfrowanym storage MMKV (klucz wygenerowany losowo i trzymany w Apple Keychain / Android Keystore). Nigdy nie przekazujemy tych danych w czytelnej postaci na nasze serwery ani do osób trzecich. Opuszczają Twoje urządzenie wyłącznie wtedy, gdy włączysz jedną z opcjonalnych funkcji opisanych w punkcie 3.2. Aby okres próbny Premium nie zaczynał się od nowa, data jego rozpoczęcia jest dodatkowo zapisana w Apple Keychain / Android Keystore oraz w Twojej kopii; nie zawiera danych szczepień i nie jest kasowana funkcją „Usuń wszystkie dane” (zob. punkt 8).</p>
-<h3>3.2 Opcjonalne konto, kopia na Twoim własnym iCloud lub Dysku Google, synchronizacja między urządzeniami i powiadomienia</h3>
-<p><strong>Logowanie do konta.</strong> Możesz zalogować się kontem Apple albo Google. Nasza usługa kont (hostowana przez Cloudflare) przechowuje wtedy wewnętrzny identyfikator użytkownika, identyfikator Twojego konta Apple / Google oraz Twój adres e-mail, jeśli dostawca go udostępni. Nie przechowuje żadnych danych szczepień. Usunięcie konta w aplikacji kasuje te informacje.</p>
-<p><strong>Kopia na Twoim własnym iCloud.</strong> Jeśli połączysz konto Apple, aplikacja utrzymuje zaszyfrowaną kopię Twoich danych, łącznie ze zdjęciami książeczki szczepień (zmniejszonymi do najwyżej 2048 pikseli dłuższego boku), w swojej prywatnej bazie danych w <strong>Twoim</strong> iCloud. Dostęp do tej bazy ma wyłącznie ta aplikacja, a aplikacja nie widzi żadnych innych Twoich danych w iCloud. Na iPhonie aplikacja korzysta z konta iCloud zalogowanego w telefonie. Na Androidzie logujesz się na stronie Apple w przeglądarce systemowej, więc aplikacja nigdy nie widzi Twojego hasła Apple; Apple przekazuje wtedy aplikacji token sesji iCloud, przechowywany w postaci zaszyfrowanej na Twoim urządzeniu (Android Keystore), a ponownego zalogowania wymaga najpóźniej co 2 tygodnie. Powrót z tego logowania do aplikacji przechodzi przez naszą stronę auth.szczepienia.macsiem.dev (hostowaną przez Cloudflare), która nie zapisuje tokenu. Klucz szyfrujący leży w tej samej prywatnej bazie, więc na nowym telefonie — iPhonie lub Androidzie — odzyskujesz dane samym zalogowaniem przez Apple. Oznacza to również, że Apple jako dostawca magazynu może być technicznie w stanie uzyskać dostęp do kopii, zależnie od ustawień ochrony danych Twojego konta Apple. Aby usunąć tę kopię, na urządzeniu Apple otwórz Ustawienia → Twoje konto Apple → iCloud → Zarządzaj pamięcią, wybierz tę aplikację i usuń jej dane.</p>
-<p><strong>Kopia na Twoim własnym Dysku Google.</strong> Jeśli połączysz konto Google, aplikacja utrzymuje zaszyfrowaną kopię Twoich danych, łącznie ze zdjęciami książeczki szczepień (zmniejszonymi do najwyżej 2048 pikseli dłuższego boku), w swoim prywatnym folderze aplikacji na <strong>Twoim</strong> Dysku Google. Folder jest ukryty, dostęp do niego ma wyłącznie ta aplikacja, a aplikacja nie widzi żadnych innych Twoich plików na Dysku. Klucz szyfrujący leży w tym samym prywatnym folderze, więc na nowym telefonie odzyskujesz dane samym zalogowaniem przez Google — bez słów odzyskiwania. Oznacza to również, że Google jako dostawca magazynu jest technicznie w stanie uzyskać dostęp do kopii, tak jak do innych danych na Twoim koncie Google. Jeśli połączysz zarówno Apple, jak i Google, kopia jest utrzymywana w obu miejscach. <strong>Żadna kopia Twoich danych, z żadnej z tych kopii, nie jest przechowywana na naszych serwerach.</strong> Kopię możesz wyłączyć w Ustawieniach, co zatrzymuje dalsze wysyłanie. Aby usunąć samą kopię, usuń ukryte dane aplikacji na Dysku Google (Ustawienia → Zarządzaj aplikacjami).</p>
-<p><strong>Synchronizacja między Twoimi urządzeniami.</strong> Jeśli sparujesz urządzenia, wpisy przechodzą między nimi zaszyfrowane od końca do końca przez nasz serwer pośredniczący (hostowany przez Cloudflare). Serwer pośredniczący przechowuje wyłącznie zaszyfrowane dane, których nie jest w stanie odszyfrować, wraz z tokenami powiadomień sparowanych urządzeń — do rozparowania albo przez maksymalnie 365 dni od ostatniej aktywności. Powiadomienia o nowych wpisach są dostarczane przez usługę powiadomień Expo i nie zawierają danych szczepień.</p>
-<p><strong>Ogłoszenia i powiadomienia.</strong> Aby wyświetlać ogłoszenia w aplikacji i wysyłać powiadomienia, aplikacja rejestruje w naszej usłudze powiadomień (hostowanej przez Cloudflare) losowy identyfikator instalacji, token powiadomień, platformę, język, wersję aplikacji, kanał wydania oraz informację, czy Premium jest aktywne. Nie zawiera to danych szczepień i jest przechowywane do czasu, gdy poprosisz nas o usunięcie.</p>
-<p><strong>Zaszyfrowany plik.</strong> Możesz też wyeksportować zaszyfrowany plik kopii i trzymać go tam, gdzie chcesz, na przykład w iCloud Drive, na Dysku Google albo w Plikach.</p>
-<h3>3.3 Dane diagnostyczne (Sentry)</h3>
-<p>Moje Szczepienia integruje Sentry (sentry.io) do raportowania awarii i błędów. Sentry zbiera:</p>
+<h2>2. Wpisy szczepień i dane lokalne</h2>
+<p>Aplikacja zapisuje profile, daty szczepień, notatki, przypomnienia i dodane przez Ciebie zdjęcia w zaszyfrowanej pamięci urządzenia. Do ochrony klucza szyfrowania używa Apple Keychain lub Android Keystore. Z organizera możesz korzystać bez logowania. Aplikacja nie łączy się z HealthKit ani Health Connect. Jeśli wyeksportujesz lub udostępnisz wpisy albo zdjęcia, pliki trafią do wybranego przez Ciebie miejsca.</p>
+<p>Aplikacja może używać aparatu i biblioteki zdjęć do dodawania zdjęć, systemowego wyboru plików do importu lub eksportu oraz powiadomień systemowych do wyświetlania przypomnień. Jeśli włączysz blokadę aplikacji, uwierzytelnianie biometryczne obsługuje system operacyjny.</p>
+
+<h2>3. Konta, kopie zapasowe i synchronizacja</h2>
+<h3>Logowanie i łączenie kont</h3>
+<p>Usługa kont hostowana przez Cloudflare obsługuje opcjonalne logowanie przez Apple lub Google. Przetwarza wewnętrzny identyfikator konta, identyfikatory dostawców, adres e-mail przekazany przez dostawcę, powiązania metod logowania i informacje potrzebne do zarządzania dostępem Premium. Możesz połączyć logowanie przez Apple i Google z tym samym kontem VaxJournal. Osobno decydujesz o włączeniu kopii zapasowej.</p>
+<p>Logowanie przez Google umożliwia zalogowanie do VaxJournal i podłączenie Dysku Google. Identyfikatora konta i adresu e-mail, jeśli Google go przekazuje, używamy do rozpoznania konta i powiązania metod logowania. Z uprawnieniem do danych aplikacji na Dysku Google VaxJournal odczytuje, tworzy i aktualizuje tylko swój prywatny folder w celu zapisania lub przywrócenia zaszyfrowanych danych aplikacji. VaxJournal nie uzyskuje dostępu do pozostałych plików na Dysku. Nie sprzedajemy danych użytkownika Google ani nie wykorzystujemy ich do reklam. Cloudflare hostuje usługę kont VaxJournal. Google hostuje prywatny folder Dysku na Twoim koncie Google.</p>
+<h3>Opcjonalne kopie w Twoim iCloud lub na Dysku Google</h3>
+<p>W wersji 2.0.18 po osobnej wyraźnej zgodzie na kopię zapasową aplikacja zapisuje nowe kopie na kontach iCloud lub Dysku Google, które połączysz na potrzeby tworzenia kopii. Jeśli połączysz oba konta, każde może przechowywać oddzielną kopię. Kopia może zawierać profile, wpisy szczepień, notatki, zdjęcia oraz datę rozpoczęcia okresu próbnego. Aplikacja szyfruje kopię i zapisuje klucz potrzebny do jej odtworzenia w obszarze aplikacji na tym samym koncie chmurowym. Nasz serwer nie otrzymuje tego klucza. Dostawca chmury ma techniczną możliwość dostępu do kopii i klucza. Dostawca obsługuje tę pamięć na własnych warunkach prywatności i bezpieczeństwa.</p>
+<p>Na iPhonie kopia iCloud korzysta z konta Apple skonfigurowanego w telefonie. Na Androidzie dostępność kopii iCloud zależy od konfiguracji aplikacji. Gdy funkcja jest dostępna, logowanie do iCloud obsługuje Apple w przeglądarce i przekazuje token sesji. Powrót do aplikacji odbywa się przez naszą stronę hostowaną przez Cloudflare, zaprojektowaną do przekazywania tokenu bez jego zapisywania. Aplikacja chroni token na urządzeniu i przesyła go do Apple przy zapytaniach do iCloud.</p>
+<p>Wyłączenie kopii zapasowej zatrzymuje kolejne zapisy przez aplikację. Istniejącą kopię usuń osobno w ustawieniach pamięci iCloud albo przez usunięcie ukrytych danych aplikacji na Dysku Google. <a href="https://macsiem.github.io/szczepienia-privacy/delete-data.html#pl">Instrukcja usuwania danych</a> obejmuje też wyeksportowane kopie.</p>
+<h3>Kopie serwerowe ze starszych wersji</h3>
+<p>Starsze wersje mogły zapisywać zaszyfrowaną kopię w naszej usłudze kont Cloudflare. Historyczny szyfrogram pozostaje w magazynie D1. Operator nie odczytuje treści historycznej kopii ani nie przenosi jej do innej chmury. Starsze aplikacje mogą pobrać szyfrogram po zalogowaniu, a przy wymaganym uprawnieniu także go zastąpić. Dostępność tej ścieżki zależy od aktywnej usługi i wersji aplikacji. Bieżące wersje zapisują nowe kopie w iCloud lub na Dysku Google. Nowa kopia w Twojej chmurze nie usuwa automatycznie historycznej kopii.</p>
+<p>W sprawie historycznej kopii, jej przechowywania lub żądania usunięcia skorzystaj ze <a href="https://macsiem.github.io/szczepienia-privacy/delete-data.html#pl">strony zgłaszania żądań usunięcia</a>. Rozpatrzymy żądanie z uwzględnieniem rzeczywistego zakresu danych i obowiązujących przepisów. Wyłączenie kopii nie usuwa zapisanych wcześniej kopii.</p>
+<h3>Synchronizacja sparowanych urządzeń</h3>
+<p>Synchronizacja rodzinna szyfruje treść wpisów i profili między sparowanymi urządzeniami (end-to-end). Serwer Cloudflare pośredniczy w wymianie zaszyfrowanych danych. Serwer przetwarza także metadane, w tym identyfikatory konta i parowania, klucze publiczne, czas przesłania i identyfikatory danych oraz, jeśli włączysz powiadomienia, tokeny push. W wersji 2.0.18 aplikacja przekazuje neutralną nazwę wyświetlaną i nieprzezroczyste identyfikatory danych synchronizacji. Klucze publiczne dostarcza serwer i są zapamiętywane przy pierwszym kontakcie. Nie są niezależnie weryfikowane podczas parowania.</p>
+
+<p>Synchronizacja jest dobrowolna i uruchamiana przez użytkownika. Profile własne oraz osób pod opieką można synchronizować w granicach posiadanego uprawnienia. W funkcji synchronizacji rodzinnej wersji 2.0.18 profil innej osoby dorosłej bez udokumentowanej podstawy nie jest przesyłany, także z kolejki offline. Oświadczenie właściciela telefonu nie zastępuje jej zgody. Inna osoba dorosła może wyrazić własną zgodę na swoim telefonie, dołączając do rodziny jednym stuknięciem po zapoznaniu się z informacją o synchronizacji. Nie zakładamy autorstwa starszych profili.</p>
+<p><strong>2.0.18.</strong> Gdy wybierzesz opuszczenie rodziny, aplikacja wstrzyma synchronizację rodzinną na tym urządzeniu i zachowa zapisane na nim dane. Bez połączenia zgłoszenie pozostanie na urządzeniu. Po odzyskaniu połączenia możesz wrócić do ustawień rodziny i samodzielnie dokończyć wysyłanie. Możesz też wybrać odłączenie tylko na tym urządzeniu. Odłączenie lokalne nie powiadomi pozostałych urządzeń. Cofnięcie zgody w aplikacji również zatrzymuje synchronizację na urządzeniu, na którym cofasz zgodę.</p>
+<p>Po przyjęciu przez usługę synchronizacji podpisana informacja o opuszczeniu pozostaje dostępna do pobrania. Pozostałe urządzenia mogą nadal synchronizować dane przez dotychczasowe połączenia do czasu otrzymania i zastosowania tej informacji. Urządzenie, które zastosuje zmianę, usuwa opuszczającego ze składu rodziny i używa nowego klucza szyfrowania. Dane wcześniej zapisane na innych urządzeniach pozostają na nich.</p>
+<p>Usługa może nadal przechowywać zaszyfrowane pakiety, w tym pakiety zawierające dane zdrowotne, oraz informacje techniczne połączenia, takie jak kod połączenia, identyfikatory urządzeń, klucze publiczne, czas i stan połączenia oraz rejestrację powiadomień, jeśli była używana. W badanej wersji usługa przechowuje do 200 najnowszych pakietów na połączenie. Nieaktywne połączenie wygasa po 365 dniach od ostatniej aktywności, która odnowiła ten okres. Samo opuszczenie rodziny, lokalne odłączenie lub wycofanie zgody w aplikacji nie usuwa automatycznie zapisów usługi. Starsze aplikacje bez obsługi podpisanego opuszczenia mogą wymagać lokalnego odłączenia.</p>
+
+<h2>4. Aktualizacje aplikacji, powiadomienia i raportowanie wersji</h2>
+<p>Przypomnienia o szczepieniach zaplanowane w aplikacji mogą być wyświetlane lokalnie na urządzeniu. Alerty synchronizacji i powiadomienia o aktualizacjach aplikacji są dostarczane przez Expo Push Service za pośrednictwem Apple Push Notification service (APNs) w iOS albo Firebase Cloud Messaging (FCM) w Androidzie. Usługi dostarczania przetwarzają tokeny i treść wiadomości. Powiadomienia zdalne są zaprojektowane tak, by przekazywać informacje techniczne lub informacje o aktualizacji aplikacji bez wpisów szczepień i zdjęć.</p>
+<p>Aby wyświetlić komunikaty w aplikacji, aplikacja pobiera pasujące wiadomości z naszej usługi w Cloudflare. Do zapytania dołącza platformę, wersję, język, kanał wydania, status Premium i identyfikatory zamkniętych komunikatów. Może też dołączyć istniejący identyfikator instalacji.</p>
+<p>Gdy usługa powiadomień o aktualizacjach jest dostępna, możesz ją włączyć w aplikacji i zezwolić na powiadomienia systemowe. W celu rejestracji i dostarczania powiadomień usługa w Cloudflare przetwarza losowy identyfikator instalacji, token Expo, platformę, język, wersję i numer kompilacji, preferencję powiadomień, kanał dystrybucji i status Premium. Wyłącz powiadomienia o aktualizacjach w aplikacji, aby wyrejestrować urządzenie. Jeśli urządzenie jest offline, aplikacja może ponowić próbę po odzyskaniu połączenia. Powiadomienia możesz też zablokować w ustawieniach urządzenia.</p>
+<p>Wersja 2.0.18 może przekazać naszej usłudze w Cloudflare wersję i numer kompilacji aplikacji, platformę i kanał wydania wraz z losowym identyfikatorem instalacji. Liczby zgłoszeń według wersji pomagają nam planować wsparcie starszych wydań. Raport jest niezależny od rejestracji powiadomień i może zostać przesłany także po ich wyłączeniu. Nie zawiera tokenu powiadomień ani wpisów szczepień. Jeśli usługa przyjmie raport, wpis instalacji wygasa po 120 dniach bez kolejnego raportu.</p>
+
+<h2>5. Diagnostyka i reklamy</h2>
+<h3>Raporty o awariach i błędach w Sentry</h3>
+<p>Korzystamy z Sentry do badania awarii i błędów aplikacji. Raport może obejmować stos wywołań, techniczne kody błędów i zdarzeń, informacje o urządzeniu i systemie oraz wersję, kompilację i kanał wydania aplikacji. Aplikacja filtruje przekazywane szczegóły. Filtry są zaprojektowane tak, by wykluczać dane konta, wpisy szczepień, zdjęcia i dane uwierzytelniające. Dane diagnostyczne są przechowywane zgodnie z ustawieniami retencji naszej usługi Sentry. Napisz do nas w sprawie okresu przechowywania lub żądania usunięcia.</p>
+<h3>Unity Ads</h3>
+<p>Gdy reklamy są dostępne, wersja bezpłatna może pokazywać baner Unity Ads na ekranie Ustawienia. Dostęp Premium, w tym w okresie próbnym aplikacji, wyłącza baner. Zależnie od Twoich wyborów i ustawień urządzenia Unity Ads może przetwarzać identyfikatory reklamowe lub identyfikatory urządzenia, przybliżoną lokalizację, dane diagnostyczne, wyświetlenia i kliknięcia reklam oraz informacje związane z zakupami udostępniane sieci reklamowej. Unity używa tych informacji do wyświetlania reklam, pomiaru ich skuteczności i zapobiegania nadużyciom. Polityka Unity opisuje, jak dostawca używa, udostępnia i przechowuje dane.</p>
+<p>Wybór dotyczący reklam możesz zmienić przełącznikiem „Reklamy spersonalizowane” na ekranie Ustawienia. Reklamy ograniczone mogą się nadal pojawiać. Na iOS reklamy spersonalizowane w aplikacji wymagają zarówno wyboru w aplikacji, jak i zezwolenia systemowego App Tracking Transparency. Zezwolenie Apple zmienisz w Ustawieniach urządzenia → Prywatność i ochrona → Śledzenie. Na Androidzie identyfikatorem reklamowym zarządzasz w ustawieniach prywatności lub reklam na urządzeniu.</p>
+
+<h2>6. Zakupy i okres próbny Premium</h2>
+<p>14-dniowy okres próbny Premium w aplikacji rozpoczyna się bez zakupu i kończy bez opłaty. Aby okres próbny nie zaczynał się od nowa, aplikacja zachowuje datę rozpoczęcia w chronionej pamięci urządzenia i może uwzględnić ją w kopiach. Wymazanie lokalnych wpisów w aplikacji może pozostawić tę datę.</p>
+<p>Apple lub Google obsługuje zakupy i płatności oraz przechowuje historię transakcji na własnych zasadach. Aplikacja używa informacji o zakupach i uprawnieniach do odblokowania Premium i przywracania zakupów. Gdy korzystasz z konta VaxJournal, usługa kont może zachować informacje o Twoich uprawnieniach Premium. Sklep pokazuje dostępne produkty, ceny i okresy rozliczeniowe. Subskrypcje odnawiają się do chwili anulowania w sklepie. Usunięcie konta VaxJournal pozostawia subskrypcję w sklepie aktywną. <a href="https://macsiem.github.io/szczepienia-privacy/terms/#pl">Warunki użytkowania i zakupów</a> opisują zarządzanie subskrypcją, przywracanie oraz zakupy jednorazowe.</p>
+
+<h2>7. Cele i podstawy prawne</h2>
 <ul>
-<li>stack trace błędów (crash logs);</li>
-<li>informacje o urządzeniu (model, wersja systemu, locale);</li>
-<li>wersję aplikacji i build number.</li>
+<li><strong>Usługi, z których korzystasz na swoje życzenie (art. 6 ust. 1 lit. b RODO).</strong> Obejmuje to działanie organizera, opcjonalne logowanie, powiadomienia oraz realizację zakupów. Dla synchronizacji i kopii dodatkowo stosujemy zgodę opisaną poniżej.</li>
+<li><strong>Prawnie uzasadniony interes (art. 6 ust. 1 lit. f).</strong> Używamy diagnostyki technicznej i raportów wersji do utrzymania aplikacji i planowania aktualizacji. Dane techniczne służą też do zapobiegania nadużyciom. Możesz sprzeciwić się przetwarzaniu na tej podstawie.</li>
+<li><strong>Wyraźna zgoda na dane dotyczące zdrowia (art. 6 ust. 1 lit. a oraz art. 9 ust. 2 lit. a RODO).</strong> W wersji 2.0.18 przed zaproszeniem do rodziny lub dołączeniem do niej prosimy osobno o wyraźną zgodę na synchronizację danych zdrowotnych. Przed włączeniem kopii prosimy o odrębną wyraźną zgodę na kopię. Aplikacja zapisuje datę i wersję udzielonej zgody. Każdą zgodę możesz wycofać w ustawieniach. Wycofanie nie wpływa na zgodność z prawem wcześniejszego przetwarzania. Zgoda udzielona teraz nie jest traktowana jako zgoda na wcześniejsze przetwarzanie. Wyłączenie funkcji nie usuwa automatycznie istniejących danych. Informacje o usunięciu podajemy wyżej.</li>
+<li><strong>Zgoda na reklamy lub śledzenie (art. 6 ust. 1 lit. a).</strong> Gdy jest wymagana, uwzględniamy Twój wybór w aplikacji i właściwe zezwolenia systemowe. Zgodę możesz wycofać bez wpływu na zgodne z prawem wcześniejsze przetwarzanie.</li>
+<li><strong>Obowiązki prawne (art. 6 ust. 1 lit. c).</strong> Przetwarzamy dane w zakresie potrzebnym do wykonania obowiązków, takich jak odpowiedź na zweryfikowane żądanie dotyczące praw.</li>
 </ul>
-<p>Aplikacja jest zaprojektowana tak, aby wykluczać dane szczepień, nazwy użytkowników i inne wrażliwe informacje z raportów diagnostycznych, oraz filtruje znane pola wrażliwe. Raporty błędów mogą jednak zawierać informacje obecne w błędzie lub jego kontekście. Dane diagnostyczne są przechowywane przez Sentry do <strong>90 dni</strong>.</p>
-<h3>3.4 Reklamy (Unity Ads)</h3>
-<p>Moje Szczepienia wyświetla nieinwazyjne reklamy na ekranach: wyłącznie Ustawienia (brak reklam na ekranach z danymi o szczepieniach). Reklamy są dostarczane przez <strong>Unity Ads</strong>, którego SDK zbiera:</p>
+
+<h2>8. Odbiorcy danych, transfery i okres przechowywania</h2>
 <ul>
-<li><strong>identyfikator reklamowy</strong> (Android Advertising ID / Apple IDFA), udostępniany Unity Ads w celu serwowania reklam;</li>
-<li>dane diagnostyczne i przybliżoną lokalizację;</li>
-<li>historię zakupów oraz interakcje z reklamami, takie jak wyświetlenia i kliknięcia, na potrzeby reklam i analityki; interakcje służą także zapobieganiu oszustwom. Unity może zbierać i udostępniać te dane; według dokumentacji interakcje są zbierane wyłącznie podczas kontaktu z samą reklamą.</li>
+<li><a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a> hostuje usługę kont i starszych kopii, synchronizację, stronę powrotu z logowania Apple, rejestrację powiadomień o aktualizacjach oraz raportowanie wersji.</li>
+<li><a href="https://www.apple.com/legal/privacy/">Apple</a> zapewnia logowanie Apple, iCloud, obsługę zakupów na iOS i usługę APNs. <a href="https://policies.google.com/privacy">Google</a> zapewnia logowanie Google, Dysk Google, obsługę zakupów na Androidzie i usługę FCM.</li>
+<li><a href="https://expo.dev/privacy">Expo</a> przekazuje powiadomienia zdalne do APNs i FCM.</li>
+<li><a href="https://sentry.io/privacy/">Sentry</a> otrzymuje raporty diagnostyczne. <a href="https://unity.com/legal/privacy-policy">Unity</a> dostarcza reklamy i mierzy ich skuteczność.</li>
 </ul>
-<p>Domyślnym trybem są <strong>reklamy nie-spersonalizowane</strong>. Na iOS, przed użyciem identyfikatora typu tracking, Moje Szczepienia wyświetla systemowy monit App Tracking Transparency (ATT); na Androidzie identyfikatorem reklamowym zarządzasz w ustawieniach systemu. Reklamy możesz trwale wyłączyć jednorazowym zakupem IAP Lifetime / Premium.</p>
-<h3>3.5 Zakupy w aplikacji (IAP)</h3>
-<p>Moje Szczepienia oferuje funkcje płatne przez Apple In-App Purchase (iOS) i Google Play Billing (Android). Przy zakupie:</p>
-<ul>
-<li>Apple / Google przetwarza wszystkie dane karty i konta — <strong>nie widzimy numeru karty, adresu rozliczeniowego ani pełnych danych konta</strong>;</li>
-<li>Apple / Google zwraca token zakupu / paragon transakcji, który Moje Szczepienia przechowuje lokalnie w celu walidacji uprawnień;</li>
-<li>przywracanie zakupów ponownie pobiera Twoje uprawnienia z Apple / Google.</li>
-</ul>
-<p>Dostępne produkty: jednorazowe odblokowanie Premium Lifetime, opcjonalny tip jar, opcjonalna subskrypcja roczna.</p>
-<h3>3.6 Uprawnienia urządzenia</h3>
-<ul>
-<li><strong>Zdjęcia / Media</strong> (<code>READ_MEDIA_IMAGES</code> / <code>PHPhotoLibrary</code>): dodawanie lub przetwarzanie obrazów z galerii (opcjonalnie, chyba że stanowi to podstawową funkcję aplikacji).</li>
-<li><strong>Pliki</strong> (<code>READ_EXTERNAL_STORAGE</code> / iOS Files): wybór dokumentów/archiwów (tylko gdy wybierzesz plik).</li>
-<li><strong>Powiadomienia</strong> (<code>POST_NOTIFICATIONS</code> / <code>UNUserNotificationCenter</code>): przypomnienia i status operacji (opcjonalnie).</li>
-<li><strong>Wibracje</strong> (<code>VIBRATE</code>): haptyczny feedback UI (opcjonalnie).</li>
-</ul>
-<p>Każde uprawnienie jest proszone kontekstowo. Możesz odmówić dowolnego uprawnienia bez utraty dostępu do podstawowych funkcji (gdy to ma zastosowanie).</p>
-<h3>3.7 Czego NIE zbieramy</h3>
-<ul>
-<li>Twojego imienia, numeru telefonu, adresu. Konto nie jest wymagane; Twój adres e-mail przetwarzamy wyłącznie wtedy, gdy zdecydujesz się zalogować (punkt 3.2).</li>
-<li>Listy kontaktów, kalendarza, SMS, historii połączeń.</li>
-<li>Precyzyjnej lokalizacji.</li>
-<li>Historii przeglądania spoza aplikacji.</li>
-<li>Danych biometrycznych (Face ID / Touch ID jest wykorzystywane wyłącznie jako blokada systemowa i nigdy nie opuszcza Twojego urządzenia).</li>
-<li>Danych zdrowotnych (HealthKit / Health Connect), finansowych ani danych kart płatniczych — <code>Moje Szczepienia</code> <strong>nie</strong> integrują HealthKit ani Health Connect; wpisy szczepień są wprowadzanymi przez użytkownika danymi organizacyjnymi, nie wymienianymi z systemowymi magazynami zdrowia.</li>
-</ul>
-<h2>4. W jakim celu przetwarzamy te dane</h2>
-<ul>
-<li><strong>Uruchamianie aplikacji na Twoim urządzeniu</strong> — lokalna pamięć i (gdy ma to zastosowanie) szyfrowanie pozwalają zachować dane między sesjami.</li>
-<li><strong>Kopia i synchronizacja Twoich własnych danych</strong> — kopia na Twoim własnym iCloud lub Dysku Google oraz synchronizacja między Twoimi urządzeniami szyfrowana od końca do końca; nie jesteśmy w stanie odczytać tych danych.</li>
-<li><strong>Poprawa stabilności</strong> — diagnostyka Sentry pomaga naprawiać awarie wpływające na korzystanie.</li>
-<li><strong>Utrzymanie wersji bezpłatnej</strong> — Unity Ads dostarcza nieinwazyjne reklamy, finansujące użytkowników nieopłacających.</li>
-<li><strong>Realizacja zakupów</strong> — Apple / Google billing realizuje wykupione przez Ciebie uprawnienia premium.</li>
-</ul>
-<h2>5. Podstawa prawna (RODO art. 6)</h2>
-<p>Dla użytkowników w Europejskim Obszarze Gospodarczym, Wielkiej Brytanii i Szwajcarii:</p>
-<ul>
-<li><strong>Wykonanie umowy</strong> (art. 6 ust. 1 lit. b RODO) — uruchamianie aplikacji, opcjonalne konto, kopia i synchronizacja między urządzeniami, powiadomienia, realizacja zakupów.</li>
-<li><strong>Prawnie uzasadniony interes</strong> (art. 6 ust. 1 lit. f RODO) — diagnostyka Sentry, zapobieganie nadużyciom, reklamy nie-spersonalizowane. Naszym interesem jest poprawa stabilności i utrzymanie wersji bezpłatnej; nie narusza to Twoich praw podstawowych.</li>
-<li><strong>Zgoda</strong> (art. 6 ust. 1 lit. a RODO) — reklamy spersonalizowane, gdy wyrazisz zgodę przez monit ATT (iOS) lub ustawienia w aplikacji. Możesz wycofać zgodę w dowolnym momencie bez wpływu na wcześniejsze przetwarzanie.</li>
-<li><strong>Obowiązek prawny</strong> (art. 6 ust. 1 lit. c RODO) — wyłącznie gdy musimy odpowiedzieć na wiążące żądanie organu.</li>
-</ul>
-<h2>6. Odbiorcy danych</h2>
-<p><strong>Nie sprzedajemy</strong> danych osobowych. Kategorie odbiorców są ograniczone do dostawców niezbędnych do działania aplikacji:</p>
-<table>
-<thead><tr><th>Odbiorca</th><th>Cel</th><th>Kategoria danych</th><th>Polityka prywatności</th></tr></thead>
-<tbody>
-<tr><td>Unity Technologies (Unity Ads)</td><td>Serwowanie reklam</td><td>Identyfikator reklamowy i inne identyfikatory, przybliżona lokalizacja, diagnostyka, historia zakupów i interakcje z reklamami</td><td><a href="https://unity.com/legal/privacy-policy">https://unity.com/legal/privacy-policy</a></td></tr>
-<tr><td>Functional Software Inc. (Sentry)</td><td>Raportowanie awarii</td><td>Stack traces, metadane urządzenia</td><td><a href="https://sentry.io/privacy/">https://sentry.io/privacy/</a></td></tr>
-<tr><td>Apple Inc. (App Store / IAP)</td><td>Realizacja zakupów na iOS</td><td>Token zakupu, uprawnienia konta</td><td><a href="https://www.apple.com/legal/privacy/">https://www.apple.com/legal/privacy/</a></td></tr>
-<tr><td>Google LLC (Play Billing)</td><td>Realizacja zakupów na Androidzie</td><td>Token zakupu, uprawnienia konta</td><td><a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></td></tr>
-<tr><td>Apple Inc. (iCloud)</td><td>Opcjonalna kopia na Twoim własnym iCloud (iOS i Android)</td><td>Zaszyfrowane dane aplikacji i ich klucz szyfrujący w prywatnej bazie aplikacji; na Androidzie także token sesji iCloud wysyłany z każdym żądaniem</td><td><a href="https://www.apple.com/legal/privacy/">https://www.apple.com/legal/privacy/</a></td></tr>
-<tr><td>Google LLC (Dysk Google)</td><td>Opcjonalna kopia na Twoim własnym Dysku Google (iOS i Android)</td><td>Zaszyfrowane dane aplikacji i ich klucz szyfrujący w prywatnym folderze aplikacji</td><td><a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></td></tr>
-<tr><td>Cloudflare, Inc.</td><td>Hosting logowania do konta, strony powrotu do aplikacji po logowaniu Apple na Androidzie, serwera pośredniczącego synchronizacji i usługi powiadomień</td><td>Identyfikatory konta i e-mail; token sesji iCloud przechodzący przez stronę powrotu (niezapisywany); dane synchronizacji zaszyfrowane od końca do końca; identyfikator instalacji, tokeny powiadomień i dane aplikacji</td><td><a href="https://www.cloudflare.com/privacypolicy/">https://www.cloudflare.com/privacypolicy/</a></td></tr>
-<tr><td>650 Industries, Inc. (usługa powiadomień Expo)</td><td>Dostarczanie powiadomień</td><td>Token powiadomień, treść powiadomienia bez danych szczepień</td><td><a href="https://expo.dev/privacy">https://expo.dev/privacy</a></td></tr>
-</tbody></table>
-<p>Możemy ujawnić dane, jeśli wymaga tego prawomocny nakaz sądowy lub inne wiążące żądanie prawne, po weryfikacji żądania i zawiadomieniu Cię, gdy jest to dopuszczalne.</p>
-<h2>7. Transfery międzynarodowe</h2>
-<p>Niektórzy odbiorcy znajdują się poza Europejskim Obszarem Gospodarczym (głównie w USA). Tam, gdzie odbywa się transfer, jest on chroniony przez:</p>
-<ul>
-<li><strong>decyzję Komisji Europejskiej w sprawie odpowiedniej ochrony</strong> (EU-US Data Privacy Framework) dla dostawców certyfikowanych w ramach DPF, w tym Google LLC;</li>
-<li><strong>Standardowe Klauzule Umowne (SCC)</strong> przyjęte przez Komisję Europejską, uzupełnione o dodatkowe zabezpieczenia tam, gdzie ma to zastosowanie;</li>
-<li>własne mechanizmy transferu odbiorców (np. wiążące zobowiązania korporacyjne Apple).</li>
-</ul>
-<p>Możesz zażądać kopii odpowiednich zabezpieczeń, pisząc na <a href="mailto:mail@macsiem.dev">mail@macsiem.dev</a>.</p>
-<h2>8. Okres przechowywania</h2>
-<table>
-<thead><tr><th>Dane</th><th>Gdzie są przechowywane</th><th>Jak długo</th></tr></thead>
-<tbody>
-<tr><td>Twoje dane w aplikacji</td><td>Wyłącznie Twoje urządzenie (zaszyfrowane)</td><td>Do momentu usunięcia, odinstalowania aplikacji lub wyczyszczenia danych aplikacji</td></tr>
-<tr><td>Kopia w Twoim iCloud</td><td>Prywatna baza aplikacji na Twoim koncie Apple</td><td>Do usunięcia danych aplikacji w ustawieniach pamięci iCloud na urządzeniu Apple</td></tr>
-<tr><td>Kopia na Twoim Dysku Google</td><td>Prywatny folder aplikacji na Twoim koncie Google</td><td>Do usunięcia ukrytych danych aplikacji na Dysku Google</td></tr>
-<tr><td>Dane logowania do konta</td><td>Nasza usługa kont (Cloudflare)</td><td>Do usunięcia konta w aplikacji</td></tr>
-<tr><td>Zaszyfrowane dane synchronizacji między urządzeniami</td><td>Nasz serwer pośredniczący (Cloudflare)</td><td>Do rozparowania albo maksymalnie 365 dni od ostatniej aktywności</td></tr>
-<tr><td>Rejestracja powiadomień</td><td>Nasza usługa powiadomień (Cloudflare)</td><td>Do czasu, gdy poprosisz nas o usunięcie</td></tr>
-<tr><td>Data rozpoczęcia okresu próbnego Premium</td><td>Apple Keychain / Android Keystore na Twoim urządzeniu oraz Twoja kopia</td><td>Zostaje po „Usuń wszystkie dane”, aby okres próbny nie zaczynał się od nowa; znika po odinstalowaniu aplikacji na Androidzie (na iPhonie Keychain może ją zachować) albo po usunięciu kopii</td></tr>
-<tr><td>Identyfikator reklamowy</td><td>Systemy Unity Ads</td><td>Zgodnie z polityką retencji Unity</td></tr>
-<tr><td>Dane awarii Sentry</td><td>Systemy Sentry</td><td>Do 90 dni od zdarzenia</td></tr>
-<tr><td>Token zakupu / paragon IAP</td><td>Twoje urządzenie + Apple / Google</td><td>Do odinstalowania; Apple / Google przechowują rekordy transakcji wg własnych polityk</td></tr>
-</tbody></table>
+<p>Dostawcy mogą przetwarzać informacje poza Europejskim Obszarem Gospodarczym. Jeśli przepisy o ochronie danych wymagają zabezpieczenia transferu, zastosowanie może mieć m.in. decyzja stwierdzająca odpowiedni stopień ochrony albo standardowe klauzule umowne. Napisz do nas, aby uzyskać informacje o zabezpieczeniach konkretnego transferu.</p>
+<p>Dane lokalne pozostają na Twoim urządzeniu do wymazania albo usunięcia pamięci aplikacji. Dane zapisane w Twojej chmurze podlegają ustawieniom przechowywania i usuwania danego konta. Aby usunąć konto VaxJournal lub zgłosić usunięcie powiązanych danych osobowych, skorzystaj z <a href="https://macsiem.github.io/szczepienia-privacy/delete-data.html#pl">instrukcji usuwania danych</a>. Zasady przechowywania i usuwania starszych kopii, danych synchronizacji i powiadomień, informacji o okresie próbnym, diagnostyki, reklam i zakupów opisano przy odpowiednich funkcjach.</p>
+
 <h2>9. Twoje prawa (RODO art. 15–22)</h2>
 <p>Przysługują Ci następujące prawa dotyczące Twoich danych osobowych:</p>
 <ul>
-<li><strong>Prawo dostępu (art. 15 RODO)</strong> — potwierdzenie, czy przetwarzamy Twoje dane, oraz ich kopia. Większość Twoich danych znajduje się już na Twoim urządzeniu; eksportuj je z aplikacji lub napisz do nas.</li>
+<li><strong>Prawo dostępu (art. 15 RODO)</strong> — potwierdzenie, czy przetwarzamy Twoje dane, oraz ich kopia. Większość Twoich danych znajduje się już na Twoim urządzeniu. Eksportuj je z aplikacji lub napisz do nas.</li>
 <li><strong>Prawo do sprostowania (art. 16 RODO)</strong> — poprawa nieprawidłowych danych. Edytuj dane bezpośrednio w aplikacji.</li>
-<li><strong>Prawo do usunięcia / "prawo do bycia zapomnianym" (art. 17 RODO)</strong> — usuń wszystkie dane przez Ustawienia → "Usuń wszystkie dane" lub odinstaluj aplikację (data rozpoczęcia okresu próbnego Premium zostaje, zob. punkt 8); usuń konto w aplikacji; usuń kopię z iCloud (na urządzeniu Apple: Ustawienia → Twoje konto Apple → iCloud → Zarządzaj pamięcią) i z Dysku Google (Ustawienia → Zarządzaj aplikacjami); w sprawie rejestracji powiadomień napisz do nas.</li>
-<li><strong>Prawo do ograniczenia przetwarzania (art. 18 RODO)</strong> — żądanie czasowego wstrzymania; napisz do nas.</li>
+<li><strong>Prawo do usunięcia (art. 17)</strong> — możesz zażądać usunięcia danych osobowych. <a href="https://macsiem.github.io/szczepienia-privacy/delete-data.html#pl">Instrukcja usuwania danych</a> obejmuje konto, dane lokalne, kopie i ustawienia powiadomień.</li>
+<li><strong>Prawo do ograniczenia przetwarzania (art. 18 RODO)</strong> — żądanie czasowego wstrzymania. Napisz do nas.</li>
 <li><strong>Prawo do przenoszenia danych (art. 20 RODO)</strong> — Ustawienia → "Eksportuj dane" tworzy plik JSON / Markdown.</li>
-<li><strong>Prawo do sprzeciwu (art. 21 RODO)</strong> — sprzeciw wobec przetwarzania opartego na prawnie uzasadnionym interesie, w szczególności reklam o charakterze profilującym. Wyłącz reklamy spersonalizowane w ustawieniach aplikacji lub przez ustawienia systemowe.</li>
+<li><strong>Prawo do sprzeciwu (art. 21 RODO)</strong> — sprzeciw wobec przetwarzania opartego na prawnie uzasadnionym interesie. Wybór dotyczący reklam możesz też zmienić zgodnie z opisem w punkcie 5.</li>
 <li><strong>Prawo do niepodlegania zautomatyzowanym decyzjom (art. 22 RODO)</strong> — Moje Szczepienia nie podejmuje wobec Ciebie zautomatyzowanych decyzji wywołujących skutki prawne ani innych istotnych skutków.</li>
 </ul>
-<p>Aby skorzystać z dowolnego prawa, napisz na <a href="mailto:mail@macsiem.dev">mail@macsiem.dev</a>. Odpowiadamy w ciągu 30 dni (przedłużalne o kolejne 60 dni w sprawach złożonych, z odpowiednim powiadomieniem).</p>
+<p>Aby skorzystać z tych praw, napisz na <a href="mailto:mail@macsiem.dev">mail@macsiem.dev</a>. Możemy poprosić o informacje potrzebne do zweryfikowania żądania. Pomiń w wiadomości dokumentację medyczną, hasła i kody uwierzytelniające.</p>
 <h2>10. Prawo do wniesienia skargi (art. 77 RODO)</h2>
 <p>Jeśli uważasz, że przetwarzamy Twoje dane niezgodnie z prawem, masz prawo wnieść skargę do organu nadzorczego. Dla mieszkańców Polski:</p>
 <p><strong>Prezes Urzędu Ochrony Danych Osobowych (PUODO)</strong> ul. Stawki 2, 00-193 Warszawa <a href="https://uodo.gov.pl">https://uodo.gov.pl</a></p>
 <p>Możesz również wnieść skargę do organu nadzorczego właściwego dla Twojego miejsca zwykłego pobytu, miejsca pracy lub miejsca domniemanego naruszenia w innym państwie EOG.</p>
 <h2>11. Prywatność dzieci</h2>
-<p>Moje Szczepienia <strong>nie jest skierowany do dzieci poniżej 13. roku życia</strong> (poniżej 16 lat tam, gdzie wymaga tego prawo lokalne). Nie zbieramy świadomie danych osobowych dzieci poniżej tej granicy. Tam gdzie rodzice wprowadzają dane szczepień dziecka do aplikacji, aplikacja działa jako <strong>osobisty organizer rodzica</strong>; wpisy pozostają na urządzeniu rodzica pod jego kontrolą. Jeśli uważasz, że dziecko przekazało nam dane bez zgody rodzica, skontaktuj się z <a href="mailto:mail@macsiem.dev">mail@macsiem.dev</a>, a niezwłocznie je usuniemy.</p>
-<p>Flagi "Designed for Families" / "Ages 5+" Apple / Google <strong>nie są</strong> ustawione na Moje Szczepienia — aplikacja jest sklasyfikowana dla użytkowników 13+.</p>
-<h2>12. Bezpieczeństwo</h2>
-<ul>
-<li><strong>Lokalna pamięć szyfrowana at-rest</strong> — wpisy szczepień, profile i przypomnienia są zapisane w MMKV z kluczem szyfrującym wyprowadzanym z urządzenia, trzymanym w Apple Keychain (iOS) / Android Keystore (Android). Klucz nigdy nie opuszcza Twojego urządzenia.</li>
-<li><strong>Nie jesteśmy w stanie odczytać Twoich danych szczepień</strong> — wpisy opuszczają Twoje urządzenie wyłącznie wtedy, gdy włączysz kopię albo synchronizację między urządzeniami. Kopia trafia na Twoje własne iCloud lub Dysk Google, nigdy na nasze serwery; synchronizacja przechodzi przez nasz serwer pośredniczący wyłącznie jako dane zaszyfrowane od końca do końca, których nie jesteśmy w stanie odszyfrować.</li>
-<li><strong>Brak integracji z HealthKit / Health Connect</strong> — nie czytamy ani nie zapisujemy danych w systemowych magazynach zdrowia; wpisy szczepień są wyłącznie wprowadzanymi przez użytkownika danymi organizacyjnymi.</li>
-<li><strong>Bezpieczeństwo transportu</strong> — wszystkie połączenia sieciowe (odświeżenie referencyjnych danych szczepień, reklamy, IAP) używają HTTPS / TLS 1.2+.</li>
-<li><strong>Minimalizacja</strong> — zbieramy wyłącznie dane niezbędne do wymienionych celów organizacyjnych.</li>
-</ul>
-<p>Żaden system nie jest w 100% bezpieczny; pamiętaj, aby aktualizować urządzenie i używać silnych blokad ekranu.</p>
-<h2>13. App Tracking Transparency (iOS) i Identyfikator Reklamowy</h2>
-<p>Na iOS, zanim Unity Ads użyje identyfikatora typu tracking, Moje Szczepienia wyświetla systemowy monit <strong>App Tracking Transparency</strong>. Jeśli odmówisz, Moje Szczepienia serwuje wyłącznie reklamy nie-spersonalizowane.</p>
-<p>Na Androidzie identyfikator reklamowy możesz zresetować lub ograniczyć w <strong>Ustawienia → Google → Reklamy</strong>. Wybór "Usuń identyfikator reklam" zatrzymuje wykorzystanie identyfikatora przez Unity Ads; reklamy nie-spersonalizowane są nadal serwowane.</p>
-<h2>14. Zakupy w aplikacji</h2>
-<p><a href="../terms/#pl">Warunki użytkowania i zakupów</a></p>
-<p>Moje Szczepienia oferuje następujące produkty IAP w App Store i Google Play: jednorazowe odblokowanie Premium Lifetime, opcjonalny tip jar, opcjonalna subskrypcja roczna.</p>
-<p>Wszystkie dane płatnicze obsługuje <strong>Apple Inc.</strong> (konto App Store / iTunes) lub <strong>Google LLC</strong> (Play Billing). Nie widzimy numeru karty, adresu rozliczeniowego ani pełnego konta Apple ID / Google. Apple i Google zwracają wyłącznie nieprzejrzysty token zakupu i metadane uprawnień, które wykorzystujemy do odblokowania funkcji. Subskrypcję możesz anulować w iOS Ustawienia → Apple ID → Subskrypcje lub w Google Play → Subskrypcje; zasady anulowania reguluje Apple / Google.</p>
-<h2>15. Zmiany polityki</h2>
-<p>Możemy aktualizować tę politykę w miarę zmian aplikacji, SDK stron trzecich lub przepisów prawa. Istotne zmiany są ogłaszane w aplikacji, a data "Ostatnia aktualizacja" na górze ulega zmianie. Dalsze korzystanie z Moje Szczepienia po zmianie oznacza akceptację zaktualizowanej polityki.</p>
-<h2>16. Kontakt</h2>
+<p>Aplikacja jest przeznaczona dla dorosłych, którzy porządkują własne wpisy lub wpisy członków rodziny. Jeśli dodajesz wpisy dotyczące dziecka, to Ty decydujesz o ich uwzględnieniu w opcjonalnej kopii, eksporcie lub synchronizacji. Jeśli sądzisz, że dziecko przekazało nam dane osobowe, napisz na <a href="mailto:mail@macsiem.dev">mail@macsiem.dev</a>.</p>
+<h2>12. Zmiany polityki</h2>
+<p>Gdy aktualizujemy politykę, zmieniamy datę widoczną u góry tej strony.</p>
+<h2>13. Kontakt</h2>
 <p>W sprawach związanych z prywatnością, wykonaniem praw lub uwagami do tej polityki:</p>
 <p><strong>Maciej Siemiński</strong> E-mail: <a href="mailto:mail@macsiem.dev">mail@macsiem.dev</a></p>
 <p>Wersja kanoniczna tej polityki: <a href="https://macsiem.github.io/szczepienia-privacy/">https://macsiem.github.io/szczepienia-privacy/</a> Źródło: <a href="https://github.com/MacSiem/szczepienia-privacy">https://github.com/MacSiem/szczepienia-privacy</a></p>
