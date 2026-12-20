@@ -71,7 +71,7 @@
     </div>
 
 <h1>Privacy Policy — VaxJournal (Moje Szczepienia)</h1>
-<p>Last updated: 2026-12-16 · Effective date: 2026-05-06</p>
+<p>Last updated: 2026-12-20 · Effective date: 2026-05-06</p>
 <p><strong>2.0.18.</strong> Descriptions marked 2.0.18 apply once that version is available for your device. The section on older server backups describes their current status.</p>
 <h2>1. Who we are</h2>
 <p>VaxJournal (Moje Szczepienia) helps you organize your family’s vaccination records and reminders. It provides information and organizational tools. Consult a healthcare professional for medical advice.</p>
@@ -91,8 +91,8 @@
 <p>On iPhone, iCloud backup uses the Apple Account configured on the phone. On Android, iCloud backup availability depends on the app configuration. When available, Apple handles iCloud sign-in in your browser and supplies a session token. The return to the app goes through our Cloudflare-hosted sign-in return page, which is designed to forward the token without storing it. The app protects the token on the device and sends it to Apple for iCloud requests.</p>
 <p>Switching off backup stops future writes by the app. Remove the existing copy separately in iCloud storage settings or by deleting hidden app data in Google Drive. The <a href="https://macsiem.github.io/szczepienia-privacy/delete-data.html#en">deletion instructions</a> also cover exported copies.</p>
 <h3>Server backups from older app versions</h3>
-<p>Older versions could store an encrypted backup in our Cloudflare account service. On December 20, 2026, records of those backups were deleted from the active D1 table; the service no longer accepts new writes of those backups. This confirmation concerns the active table and does not establish what happened to other copies. Current versions save new backups to iCloud or Google Drive.</p>
-<p>For questions about data or a deletion request, use the <a href="https://macsiem.github.io/szczepienia-privacy/delete-data.html#en">deletion request page</a>. Switching off backup does not delete copies already stored in your cloud.</p>
+<p>Older versions could store an encrypted backup in our Cloudflare account service. On December 20, 2026, we removed historical backup records from the active D1 table. The table contained no records after deletion. The service no longer accepts new backup writes through that path. This does not confirm deletion of other copies or infrastructure backups.</p>
+<p>For questions about data or deletion requests, use the <a href="https://macsiem.github.io/szczepienia-privacy/delete-data.html#en">deletion request page</a>. Copies in iCloud and Google Drive remain under your control and require separate deletion.</p>
 <h3>Synchronization between paired devices</h3>
 <p>Family sync encrypts record and profile content between paired devices (end-to-end). The Cloudflare server relays encrypted data. The server also processes metadata, including account and pairing identifiers, public keys, transmission times and data identifiers, and push tokens if you enable notifications. In version 2.0.18 the app sends a neutral display name and opaque sync data identifiers. Public keys are supplied by the server and remembered on first contact. They are not independently verified during pairing.</p>
 
